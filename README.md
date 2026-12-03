@@ -3,8 +3,6 @@
 A simple REST API built with **Go** and the **Gin** framework for managing tasks.
 Data is stored **in memory** (a Go map), so no database is required.
 
-> Built as the practical assessment for the *Gin Fundamentals* session.
-
 ---
 
 ## Table of Contents
